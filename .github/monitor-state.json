@@ -37,7 +37,7 @@
     "3um3le3ee/pfSense-wireguard-peer-export": "v1.3.0",
     "MarceloMayo74/pfsense-wgeasy": "v0.4.3",
     "mmahrous/pfSense-pkg-Mullvad": "v0.1.0",
-    "nopoz/pfsense-dnscrypt-proxy": "v1.2.13",
+    "nopoz/pfsense-dnscrypt-proxy": "v1.2.14",
     "pfrest/pfSense-pkg-RESTAPI": "v2.11.1",
     "pfrest/pfSense-pkg-saml2-auth": "v2.1.1",
     "tmiland-lab/pfsense-airvpn-remotes": "v0.2.8",
