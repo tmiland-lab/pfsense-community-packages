@@ -8,14 +8,14 @@
 (./All/pfSense-pkg-configbackup-0.1.6.pkg) = a63c2c9d02e393db17ca1917c7410b150992c57197ad6b84650d8f9b8c06b2a6
 (./All/pfSense-pkg-dnscrypt-proxy-1.2.10.pkg) = a2e664523da4e081272d3b941174233b4b06b41dcc6a1ed8ab70487fcde84bad
 (./All/pfSense-pkg-ovpn-totp-0.1.0.pkg) = 883c2687bbbc47ae12cd0c0ca7f0b5f2fb1af83f0a62870d36aaed59b394fd2c
-(./All/pfSense-pkg-speedtest-0.1.1_1.pkg) = 7a8976a379039528f36c980ee3c2f514e0fa47ce1785c4dff337a97e9e63ccc9
+(./All/pfSense-pkg-speedtest-0.1.1_1.pkg) = 1f7924e6f5301f76f1a0685de08094b4b819ff881438f38463ca31375d6dc6cc
 (./All/pfSense-pkg-vpn-providers-0.1.11.pkg) = 3f41d11d2d658c64481f4c81e36344f1961481c74aa7bd97d8c96b90abbc3afd
 (./All/pfSense-pkg-wg-export-1.2.0.pkg) = babb3f66c7ef40d4ab62a6b775546f17d0b0c738876d6d751ca9f1256e4b375d
 (./All/pfSense-pkg-wgeasy-0.4.3.pkg) = 641ea94c8664c1f72de4cdc0fc13baca08815d5d21b73c044648d95bd45e4bf4
 (./All/pfSense-theme-lightdark-0.2.3.pkg) = a688c8f8885886fb0d8dea389888f4c280c21a625dae4c5d4edd11410e8a38fb
 (./community.pub) = af462e9b6d23ce80dd83541ddba5a7f51eeb99b1097ec5d2a62f69bd0d785256
-(./data.pkg) = 65a211c21308071d15bf95aa9fd26860a1b15eb0dd1c70c8c6b40f7a90cb8cea
+(./data.pkg) = c5d06b85e63d8693a570a636d00aa86a3d9f5864ef56c4c1060f8276c8ac3bbc
 (./CHECKSUMS.txt) = e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 (./meta) = 570a3679cdc070aadc70267e70e518cf00944464f240619ee7ce7eeb04bc4fef
 (./meta.conf) = 570a3679cdc070aadc70267e70e518cf00944464f240619ee7ce7eeb04bc4fef
-(./packagesite.pkg) = 9c2f98cd012a4e43fb38a4e516196e4e9340ebecf2da944f36675747b081aae3
+(./packagesite.pkg) = ec64955fcd945ea3d1afae5d8beced2b6bead3aad8e595126bb2d4faeee8a1f2
